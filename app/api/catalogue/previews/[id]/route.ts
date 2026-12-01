@@ -1,3 +1,4 @@
+import {catalogueAccess,catalogueFailure} from "../../../../../lib/security/catalogue";
 import {
   requireApproved,
   portalFailure,
@@ -19,7 +20,8 @@ export async function GET(
   if (!uuid(id) || !version || !/^[a-f0-9]{64}$/.test(version))
     return new Response(null, { status: 404, headers });
   try {
-    await requireApproved();
+    const {user}=await requireApproved();
+    await catalogueAccess(request,user.id,"preview",{id});
     const { key } = await catalogueAction(null, "public_preview", {
       id,
       version,
@@ -33,6 +35,6 @@ export async function GET(
       },
     });
   } catch (error) {
-    return portalFailure(error);
+    return catalogueFailure(error);
   }
 }

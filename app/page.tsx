@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { usePortalAccess } from "../lib/portal/use-access";
 import { browserClient } from "../lib/supabase/browser";
+import {SiteFooter} from "../components/SiteFooter";
 import { AuthPanel } from "../components/AuthPanel";
 import { PricingPanel } from "../components/PricingPanel";
 import type { Drawing } from "../lib/catalogue/types";
@@ -26,35 +27,32 @@ export default function Home() {
     [sort, setSort] = useState("new"),
     [view, setView] = useState("grid");
   const [zoom, setZoom] = useState(false);
-  useEffect(() => {
-    if (access.phase !== "approved") {
-      setZoom(false);
+  const [resultPage,setResultPage]=useState(1),[total,setTotal]=useState(0),[more,setMore]=useState(false),[loading,setLoading]=useState(false),[courts,setCourts]=useState<string[]>([]),[revision,setRevision]=useState(0);
+  const [detail,setDetail]=useState<Drawing|null>(null),[detailLoading,setDetailLoading]=useState(false);
+  useEffect(()=>{setResultPage(1)},[q,court,suspect,lawyer,caseName,from,to,sort]);
+  useEffect(()=>{
+    if(access.phase!=="approved"||page!=="beeldbank"){setDrawings([]);return;}
+    const controller=new AbortController();setLoading(true);setError("");
+    const timer=setTimeout(()=>{
       setDrawings([]);
-      return;
-    }
-    const controller = new AbortController();
-    setError("");
-    fetch("/api/drawings", { cache: "no-store", signal: controller.signal })
-      .then(async (r) => {
-        if (r.status === 401 || r.status === 403) {
-          void refreshAccess();
-          throw Error("Je toegang moet opnieuw worden gecontroleerd.");
-        }
-        if (!r.ok) throw Error();
-        return r.json();
-      })
-      .then((d) => {
-        if (!controller.signal.aborted && Array.isArray(d.drawings))
-          setDrawings(d.drawings);
-      })
-      .catch(() => {
-        if (!controller.signal.aborted)
-          setError(
-            "De tekeningen konden niet worden geladen. Vernieuw de pagina om opnieuw te proberen.",
-          );
-      });
-    return () => controller.abort();
-  }, [access.phase, refreshAccess]);
+      fetch('/api/catalogue/search',{method:'POST',headers:{'Content-Type':'application/json'},cache:'no-store',signal:controller.signal,body:JSON.stringify({q,court,suspect,lawyer,caseName,from,to,sort,page:resultPage})})
+      .then(async r=>{const data=await r.json();if(!r.ok)throw Error(data.error||'Zoeken is niet gelukt.');return data;})
+      .then(data=>{if(!controller.signal.aborted){setDrawings(data.drawings||[]);setTotal(data.total||0);setMore(!!data.has_more);setCourts(data.courts||[]);}})
+      .catch(e=>{if(!controller.signal.aborted)setError(e.message)})
+      .finally(()=>{if(!controller.signal.aborted)setLoading(false)});
+    },450);
+    return()=>{clearTimeout(timer);controller.abort();};
+  },[access.phase,page,q,court,suspect,lawyer,caseName,from,to,sort,resultPage,revision]);
+  useEffect(()=>{
+    if(access.phase!=="approved"||page!=="tekening"||!selectedId){setDetail(null);return;}
+    const controller=new AbortController();setDetail(null);setDetailLoading(true);setError("");
+    fetch('/api/drawings/'+encodeURIComponent(selectedId),{cache:'no-store',signal:controller.signal})
+    .then(async r=>{const data=await r.json();if(!r.ok)throw Error(data.error||'Tekening niet beschikbaar.');return data;})
+    .then(data=>{if(!controller.signal.aborted)setDetail(data.drawing)})
+    .catch(e=>{if(!controller.signal.aborted)setError(e.message)})
+    .finally(()=>{if(!controller.signal.aborted)setDetailLoading(false)});
+    return()=>controller.abort();
+  },[access.phase,page,selectedId]);
   useEffect(() => {
     function route() {
       const hash = location.hash.slice(1) || "beeldbank";
@@ -66,8 +64,8 @@ export default function Home() {
     window.addEventListener("hashchange", route);
     return () => window.removeEventListener("hashchange", route);
   }, []);
-  const selected = drawings.find((d) => String(d.id) === selectedId) || null;
-  const isSample = drawings.every((d) => d.isSample !== false);
+  const selected = detail && String(detail.id)===selectedId ? detail : null;
+  const isSample = false;
   function reset() {
     setQ("");
     setCourt("");
@@ -77,38 +75,7 @@ export default function Home() {
     setFrom("");
     setTo("");
   }
-  const filtered = drawings
-    .filter(
-      (d) =>
-        (!q ||
-          [
-            d.title,
-            d.court,
-            d.caseName,
-            d.suspect,
-            d.lawyer,
-            ...(d.keywords || []),
-            d.crimePlace,
-            d.crimeType,
-            d.crimeDescription,
-          ]
-            .join(" ")
-            .toLowerCase()
-            .includes(q.toLowerCase())) &&
-        (!court || d.court === court) &&
-        d.suspect.toLowerCase().includes(suspect.toLowerCase()) &&
-        d.lawyer.toLowerCase().includes(lawyer.toLowerCase()) &&
-        d.caseName.toLowerCase().includes(caseName.toLowerCase()) &&
-        (!from || d.date >= from) &&
-        (!to || d.date <= to),
-    )
-    .sort((a, b) =>
-      sort === "title"
-        ? a.title.localeCompare(b.title)
-        : sort === "old"
-          ? a.date.localeCompare(b.date)
-          : b.date.localeCompare(a.date),
-    );
+  const filtered = drawings;
   const authMode = ["inloggen", "registreren", "herstellen"].includes(page)
     ? (page as "inloggen" | "registreren" | "herstellen")
     : "inloggen";
@@ -200,7 +167,7 @@ export default function Home() {
                 </section>
                 <form
                   className="searchbar"
-                  onSubmit={(e) => e.preventDefault()}
+                  onSubmit={(e) => {e.preventDefault();setResultPage(1);setRevision(n=>n+1)}}
                 >
                   <input
                     aria-label="Zoek in de beeldbank"
@@ -236,12 +203,7 @@ export default function Home() {
                       onChange={(e) => setCourt(e.target.value)}
                     >
                       <option value="">Alle rechtbanken</option>
-                      {[
-                        ...new Set(
-                          drawings.map((d) => d.court).filter(Boolean),
-                        ),
-                      ]
-                        .sort((a, b) => a.localeCompare(b, "nl"))
+                      {courts
                         .map((c) => (
                           <option key={c}>{c}</option>
                         ))}
@@ -268,7 +230,7 @@ export default function Home() {
                 <div className="toolbar">
                   <div>
                     <span className="count" aria-live="polite">
-                      {filtered.length} tekeningen
+                      {loading ? "Zoeken…" : `${total} tekeningen · pagina ${resultPage}`}
                     </span>{" "}
                     <button className="textlink" onClick={reset}>
                       Wis filters
@@ -332,11 +294,9 @@ export default function Home() {
                   {!filtered.length && !error && (
                     <div className="empty">
                       <h3>
-                        {drawings.length
-                          ? "Geen tekeningen gevonden"
-                          : "Tekeningen laden…"}
+                        {loading ? "Tekeningen laden…" : "Geen tekeningen gevonden"}
                       </h3>
-                      {!!drawings.length && (
+                      {!loading && (
                         <button className="secondary" onClick={reset}>
                           Alle tekeningen tonen
                         </button>
@@ -344,6 +304,7 @@ export default function Home() {
                     </div>
                   )}
                 </div>
+                <div className="history-pagination"><button className="secondary" disabled={loading||resultPage===1} onClick={()=>setResultPage(n=>n-1)}>Vorige</button><span>Pagina {resultPage}</span><button className="secondary" disabled={loading||!more} onClick={()=>setResultPage(n=>n+1)}>Volgende</button></div>
                 {isSample && (
                   <div className="notice">
                     Ontwikkelversie · Titels, data, rechtbanken, namen en zaken
@@ -477,17 +438,14 @@ export default function Home() {
             )}
             {page === "tekening" && !selected && (
               <section className="pagehead">
-                <h2>Tekening niet gevonden</h2>
+                <h2>{detailLoading?"Tekening laden…":"Tekening niet beschikbaar"}</h2><p role={error?"alert":"status"}>{error|| (detailLoading?"Even geduld…":"Open een zoekresultaat in de beeldbank.")}</p>
                 <a href="#beeldbank">Terug naar de beeldbank</a>
               </section>
             )}
           </>
         )}
       </main>
-      <footer>
-        <span>© Nicole van den Hout · Alle rechten voorbehouden</span>
-        {member && isSample && <span>Ontwikkelversie · Voorbeeldgegevens</span>}
-      </footer>
+      <SiteFooter/>
       {member && zoom && selected && (
         <dialog
           open

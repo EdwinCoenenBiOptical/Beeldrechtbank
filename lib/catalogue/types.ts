@@ -1,6 +1,7 @@
 export type Drawing = {
   id: number | string;
   key?: string;
+  detailsLoaded?:boolean;
   title: string;
   preview: string;
   court: string;

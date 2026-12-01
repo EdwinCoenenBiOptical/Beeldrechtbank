@@ -1,0 +1,765 @@
+{
+  "privacy": {
+    "title": "Privacy- en cookieverklaring Beeldrechtbank",
+    "version": "2.2",
+    "date": "1 december 2026",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "**Conceptversie 2.2 — 1 december 2026. Rechtstreeks bijgewerkte versie van het aangeleverde concept. Ter beoordeling door Nicole en haar juridisch adviseur; nog niet vastgesteld.**"
+      },
+      {
+        "type": "paragraph",
+        "text": "De oorspronkelijke structuur en relevante bepalingen zijn behouden en inhoudelijk aangevuld. Interne notities tussen blokhaken zijn geen definitieve openbare clausules. OPEN BESLUIT/JURIDISCHE CONTROLE markeert nog te bevestigen keuzes; INVOERINGSSTATUS en BESLOTEN, NOG NIET INGEVOERD onderscheiden de huidige techniek van het beoogde beleid. Verwijder deze notities pas na de betreffende beslissing of aantoonbare invoering. Dit document wordt als concept ter inzage gepubliceerd."
+      },
+      {
+        "type": "heading",
+        "text": "1. Wie is verantwoordelijk?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nicole van den Hout, handelend onder de naam Nicole van den Hout (eenmanszaak), met als geregistreerd adres Kwikstaartlaan 42 Box C 2794, 3704 GS Zeist, KvK 52547507, is verantwoordelijk voor de verwerking van persoonsgegevens binnen Beeldrechtbank. Voor privacyvragen of verzoeken: info@rechtbanktekeningen.nl."
+      },
+      {
+        "type": "heading",
+        "text": "2. Over Beeldrechtbank en deze verklaring"
+      },
+      {
+        "type": "paragraph",
+        "text": "Beeldrechtbank is de besloten distributievoorziening voor journalistieke rechtbankverslaggeving. Via het portal kunnen journalisten en redacties rechtbanktekeningen van openbare zittingen vinden, selecteren en voor publicatie in licentie nemen, vergelijkbaar met een persbureau. Beeldrechtbank is de naam van dit portal en deze dienst en is geen onderdeel van de Rechtspraak."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deze verklaring bestaat uit drie delen:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Deel A gaat over gebruikers van het portal: journalisten en medewerkers van redacties; Deel B gaat over personen die op tekeningen zijn afgebeeld of in de catalogus worden genoemd, zoals verdachten; Deel C bevat bepalingen die voor iedereen gelden."
+      },
+      {
+        "type": "paragraph",
+        "text": "Het portal zelf is alleen toegankelijk voor journalisten en redacties. Omdat deel B gaat over mensen die geen account hebben, moet de vastgestelde verklaring zonder inloggen openbaar bereikbaar zijn, onder meer via de footer."
+      },
+      {
+        "type": "note",
+        "text": "[INVOERINGSSTATUS: de openbare documentpagina’s en footer zijn nog niet ingevoerd. Publiceer de definitieve verklaring voordat de vastgestelde registratieprocedure in gebruik wordt genomen.]"
+      },
+      {
+        "type": "paragraph",
+        "text": "Deel A — Gebruikers van het portal"
+      },
+      {
+        "type": "heading",
+        "text": "3. Welke gegevens verwerken wij?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Accountaanvraag en toelating. Naam, eventueel tussenvoegsel, e-mailadres, organisatie of redactie en KvK-nummer. Wij bewaren de status van e-mailbevestiging, beoordeling, bedrijfskoppeling en toegangsrechten. Voor de beoogde journalistieke toelatingscontrole wordt alleen noodzakelijke bewijsinformatie vastgelegd, bij voorkeur beoordelaar, datum, uitkomst en zo nodig geldigheidsdatum. Wij vragen niet standaard om een kopie van een identiteitsbewijs of perskaart."
+      },
+      {
+        "type": "note",
+        "text": "[OPEN BESLUIT: de persstatuscontrole en bewijsregistratie moeten nog worden georganiseerd. Een volledig perskaartnummer wordt niet zonder vastgestelde noodzaak bewaard.]"
+      },
+      {
+        "type": "paragraph",
+        "text": "Inloggen. De inlogdienst verwerkt authenticatiegegevens die nodig zijn om veilig in te loggen en een wachtwoord te herstellen. Beheerders kunnen het door jou gekozen wachtwoord niet inzien. Deel je wachtwoord nooit met ons of met andere gebruikers."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bestellingen en downloads. Account en organisatie, gekozen tekening en toepassing, prijs, btw, tijdstip, referentie of PO-code en de geaccepteerde bestelverklaring. Downloadregistraties kunnen de aanvrager, tekening, bestandsnaam, tijdstip en technische afhandelstatus bevatten. Een registratie dat een bestand aan de browser is aangeboden, is geen bewijs dat het bestand daadwerkelijk is geopend of opgeslagen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Facturatie en contact. De noodzakelijke bedrijfs-, adres-, contact- en factuurgegevens, correspondentie en gegevens over foutmeldingen of incidenten."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gebruik van de catalogus. Beoogd is registratie van beveiligingsrelevante handelingen: accountkenmerk, tijdstip, soort handeling en bij een beeldraadpleging het interne beeldkenmerk. Wij bewaren niet standaard de volledige ingevoerde zoektekst, omdat die zelf persoonsgegevens over rechtszaken kan bevatten. Toegang wordt beperkt tot specifiek bevoegde beheerders. De registratie wordt niet gebruikt voor marketing, personeelsbeoordeling of het volgen van journalistieke interesses."
+      },
+      {
+        "type": "note",
+        "text": "[INVOERINGSSTATUS: zoek-/raadpleeglogging is besloten maar nog niet gebouwd. Vervang “beoogd” pas door een actuele beschrijving na invoering en toetsing.]"
+      },
+      {
+        "type": "paragraph",
+        "text": "Technische gegevens. Hosting- en inlogleveranciers verwerken technische gegevens zoals IP- adres, browsertype en tijdstip in hun beveiligings- en toegangslogs."
+      },
+      {
+        "type": "paragraph",
+        "text": "Aanvaarding van voorwaarden. Na invoering van de vastgestelde akkoordprocedure worden accountkenmerk, exacte documentversie en datum/tijd van aanvaarding opgeslagen, gekoppeld aan de bijbehorende onveranderbare tekst of controlewaarde."
+      },
+      {
+        "type": "note",
+        "text": "[INVOERINGSSTATUS: deze akkoordvastlegging is nog te bouwen. De afzonderlijke akkoordverklaring bij een bestelling bestaat al.] Deze privacyverklaring wordt ter informatie aangeboden; zij is geen toestemmingsverklaring."
+      },
+      {
+        "type": "heading",
+        "text": "4. Waarom en op welke grondslag?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Voor gebruikersgegevens gelden, afhankelijk van de relatie en het doel, de volgende grondslagen:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Accountaanvraag, toelatingscontrole en toegangsbeheer:** uitvoering van de overeenkomst (artikel 6 lid 1 onder b AVG) voor zover de gebruiker daarbij partij is; voor contactpersonen van organisaties het gerechtvaardigde belang (f) bij een veilige en op de doelgroep gerichte dienstverlening.",
+          "**Bestellingen, downloads en aantonen van gebruiksrechten:** uitvoering van de overeenkomst (b), voor zover toepasselijk op de betrokkene, en gerechtvaardigd belang (f) bij dienstverlening aan de organisatie en het aantonen van licenties.",
+          "**Facturatie en administratie:** uitvoering van de dienstverlening en wettelijke verplichtingen (c), met name de fiscale bewaarplicht voor de daarvoor vereiste gegevens.",
+          "**Beveiliging, voorkomen van misbruik en incidentafhandeling:** gerechtvaardigd belang (f) bij bescherming van gebruikers en de gevoelige catalogus. Logging ondersteunt onderzoek; rate limiting beperkt misbruik maar voorkomt kopiëren niet volledig.",
+          "**Kennisgevingen over correctie of afscherming:** uitvoering van de dienstverlening en, waar de ontvanger geen contractspartij is, het gerechtvaardigde belang bij correcte en veilige dienstverlening."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Bij gerechtvaardigd belang beperken wij de verwerking tot wat noodzakelijk is en wegen wij de belangen van betrokkenen mee. De afweging voor gebruikerslogging staat los van die voor de journalistieke catalogus. Een account wordt niet afhankelijk gemaakt van onnodige marketingtoestemming."
+      },
+      {
+        "type": "note",
+        "text": "[OPEN JURIDISCHE CONTROLE: bevestig per gebruikerscategorie de toepasselijke grondslag en de belangenafweging. De overeenkomst met een organisatie is niet automatisch een overeenkomst met haar werknemer.]"
+      },
+      {
+        "type": "heading",
+        "text": "5. Met wie delen wij gegevens?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bevoegde beheerders hebben toegang voor beoordeling van aanvragen, ondersteuning, administratie en beveiliging. Andere gebruikers binnen dezelfde organisatie kunnen de bestellingen en downloads van hun organisatie zien; zij krijgen daarmee geen toegang tot gegevens van andere organisaties. Noodzakelijke technische beheerders krijgen uitsluitend toegang voor hun werkzaamheden en onder passende bevoegdheids- en vertrouwelijkheidsafspraken."
+      },
+      {
+        "type": "paragraph",
+        "text": "**Supabase — accounts, authenticatie en database.** Het primaire project staat in AWS-regio eu-west-1, Ierland (EU/EER). De gelezen DPA noemt Supabase Pte. Ltd., Singapore, als contractpartij/data-importeur en bevat Europese standaardcontractbepalingen voor de daarin omschreven internationale doorgiften. De organisatiepagina bevestigt dat de DPA onderdeel is van de voorwaarden, behoudens een eerder gesloten toepasselijke overeenkomst. De subverwerkerslijst noemt ook onder meer Supabase, Inc. in de VS. Primaire EU-opslag sluit toegang of verdere verwerking buiten de EER niet uit."
+      },
+      {
+        "type": "paragraph",
+        "text": "**Netlify — hosting en serverfuncties.** De aangeleverde DPA van 13 november 2026 noemt Netlify, Inc., Verenigde Staten, verklaart deelname aan EU-US DPF en bevat SCC’s voor doorgiften die daar niet onder vallen. Dit is een contractuele verklaring; de actuele registerstatus en concrete Functions-regio zijn nog te bevestigen. De DPA verlangt uitdrukkelijke contractuele toestemming voor bijzondere of andere gevoelige gegevens. Of de catalogusverwerking daaronder is toegestaan, is nog niet bevestigd."
+      },
+      {
+        "type": "paragraph",
+        "text": "**Microsoft OneDrive — beeldbestanden.** De huidige koppeling gebruikt persoonlijke Microsoft-accounts. Een zakelijke Microsoft 365-/OneDrive for Business-omgeving of toepasselijkheid van de EU Data Boundary is niet aangetoond. Contractspartij, abonnement, opslag, back-ups, toegang en doorgifte moeten nog worden bevestigd."
+      },
+      {
+        "type": "paragraph",
+        "text": "**Moneybird — facturatie en financiële administratie.** Naast contact- en factuurgegevens kunnen in de huidige factuurregels beeldtitels en oorspronkelijke bestandsnamen voorkomen. Die kunnen identificerende informatie bevatten. De factuurinhoud wordt daarom meegenomen in de gegevensminimalisatie. De precieze verwerking, subverwerkers en eventuele doorgifte moeten worden bevestigd."
+      },
+      {
+        "type": "paragraph",
+        "text": "**Rootnet — mail.** Bestel- en aanmeldingsmails bevatten noodzakelijke account-/bestelgegevens. Ook titels of vrije referenties kunnen identificerende informatie bevatten. Controle van inhoud, ontvangers, verwerkersafspraken, subverwerkers en eventuele doorgifte blijft onderdeel van de leveranciersbeoordeling."
+      },
+      {
+        "type": "note",
+        "text": "[OPEN LEVERANCIERSCONTROLE: de bovenstaande tekst legt vast wat is bevestigd en wat nog open is; zij is niet bedoeld als definitieve openbare garantie. Rond toepasselijke DPA’s, contractpartijen, rollen, toestemming voor gevoelige gegevens, relevante TIA’s, regio’s en doorgiften af. Verwijder daarna interne statuszinnen en beschrijf de werkelijk geldende afspraken. Een Nederlandse vestiging bewijst niet dat alle verwerking in Nederland plaatsvindt.]"
+      },
+      {
+        "type": "paragraph",
+        "text": "Partijen ontvangen alleen gegevens die voor hun rol nodig zijn. Een aanmeldingsmelding aan de beheerder bevat bijvoorbeeld naam, e-mailadres, organisatie en KvK-nummer. Een account goedkeuren maakt op zichzelf geen Moneybird-klantcontact aan. Wij verkopen geen persoonsgegevens. Wettelijke verstrekkingen aan bevoegde instanties blijven mogelijk. Waar een leverancier voor bepaalde gegevens zelfstandig verantwoordelijke is, wordt dat in de definitieve verklaring onderscheiden van verwerking namens Beeldrechtbank."
+      },
+      {
+        "type": "heading",
+        "text": "6. Hoe lang bewaren wij gegevens?"
+      },
+      {
+        "type": "note",
+        "text": "[INVOERINGSSTATUS: de termijnen hieronder vormen het uit te werken bewaarbeleid. Automatische verwijdering/anonimisering is nog niet voor alle categorieën ingericht of getest. Publiceer de termijnen pas als het beleid uitvoerbaar is en uitzonderingen zijn afgebakend.]"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Niet bevestigde en afgewezen aanvragen:** uiterlijk drie maanden na laatste afhandeling verwijderen of anonimiseren, tenzij langer bewaren aantoonbaar nodig is voor een concreet misbruikonderzoek.",
+          "**Actieve account- en toelatingsgegevens:** gedurende de relatie; uiterlijk drie maanden na beëindiging verwijderen of anonimiseren voor zover zij niet noodzakelijk zijn voor de hieronder genoemde bewijs-, administratie- of geschildoelen.",
+          "**Beperkt bestel- en licentiebewijs:** zolang redelijkerwijs een beroep op het gebruiksrecht kan worden gedaan. Beperk dit tot de noodzakelijke organisatie-/bevestigingsgegevens, intern beeldkenmerk, toepassing, datum, prijs en akkoordtekst/versie. Dit rechtvaardigt geen onbeperkte bewaring van alle login- en downloadgegevens.",
+          "**Factuur- en fiscale administratie:** zeven jaar voor de gegevens waarop die fiscale bewaarplicht ziet; niet automatisch voor alle portalgegevens.",
+          "**Operationele downloadhistorie:** twaalf maanden, tenzij langer bewaren nodig is voor een concreet geschil of incident.",
+          "**Zoek- en raadpleeglogs:** uiterlijk 90 dagen na registratie automatisch verwijderen. Alleen gegevens die noodzakelijk zijn voor een concreet incident of geschil worden apart afgeschermd bewaard. Reden en noodzakelijke duur worden vastgelegd en periodiek herbeoordeeld; verwijderen zodra de noodzaak vervalt.",
+          "**IP-adressen voor verzoekbegrenzing:** zo kort mogelijk; de keuze voor volledige/gepseudonimiseerde waarden en de concrete termijn worden nog vastgesteld. Pseudonimisering maakt gegevens niet automatisch anoniem.",
+          "**Eigen technische logs:** beoogd dertig dagen; exacte inrichting en uitzonderingen nog te bevestigen.",
+          "**Netlify-logs:** de aangeleverde DPA noemt CDN-/toegangslogs 30 dagen online en archivering tot maximaal 13 maanden; algemene platformlogs 90 dagen online en één jaar offline; beveiligings-/misbruiklogs 365 dagen online en archivering tot maximaal zes jaar. Dit zijn leveranciersbepalingen; gegevensinhoud, toepasselijkheid en eventuele instelmogelijkheden worden afzonderlijk gecontroleerd.",
+          "**Logs van andere leveranciers:** concrete termijnen en toepasselijkheid nog te bevestigen; geen onbewezen algemene dertigdagengarantie.",
+          "**Correspondentie en incidentdossiers:** beoogd één jaar na afhandeling, of langer zolang een concreet geschil of incident dit rechtvaardigt; periodieke noodzakelijkheidstoets.",
+          "**Back-ups:** concrete leveranciers- en hersteltermijnen nog vast te stellen. Verwijderde gegevens worden niet voor normaal gebruik teruggezet. Bij noodzakelijk herstel worden eerdere verwijderingen opnieuw toegepast voor zover de herstelprocedure dat vereist."
+        ]
+      },
+      {
+        "type": "note",
+        "text": "[OPEN: test het bewaarbeleid tegen de databasekoppelingen. Accountverwijdering mag noodzakelijk licentiebewijs en financiële administratie niet onbedoeld verwijderen. Leg de concrete back-uptermijnen en leverancierslogtermijnen vast; vul geen termijn op gevoel in.]"
+      },
+      {
+        "type": "heading",
+        "text": "7. Cookies en vergelijkbare browseropslag"
+      },
+      {
+        "type": "paragraph",
+        "text": "Het portal gebruikt alleen functionele browseropslag die nodig is voor inloggen, sessiebeheer en het veilig koppelen van externe diensten. Dit omvat authenticatiecookies van Supabase, met een levensduur van … . Voor beheerders worden bij het koppelen van externe diensten tijdelijke beveiligingscookies geplaatst met een maximale duur van tien minuten, die na afhandeling worden verwijderd."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wij gebruiken geen analytische, advertentie- of trackingcookies (bevestigen na controle van het browsergedrag en de hostinginstellingen) . Voor strikt noodzakelijke opslag is geen toestemming vereist. Als wij in de toekomst niet-noodzakelijke cookies willen gebruiken, vragen wij daarvoor vooraf je toestemming, die je even eenvoudig kunt weigeren of intrekken. Je kunt cookies via je browser verwijderen; daarna moet je mogelijk opnieuw inloggen."
+      },
+      {
+        "type": "note",
+        "text": "[INVOERINGSSTATUS: controleer de authenticatiecookies en projectinstellingen in een echte browser. Token-, refresh-token-, sessie- en cookielevensduur zijn niet hetzelfde. De tienminutentermijn van de tijdelijke beheerderscookies is in de code bevestigd. Er is functionele sessieopslag voor een beheerderstest. De afwezigheid van tracking moet ook tegen daadwerkelijk browserverkeer en hostingopties worden getoetst.]"
+      },
+      {
+        "type": "heading",
+        "text": "8. Jouw rechten als gebruiker"
+      },
+      {
+        "type": "paragraph",
+        "text": "Je kunt ons vragen om inzage in, correctie, verwijdering of beperking van je persoonsgegevens, en waar van toepassing om overdracht. Bij verwerking op basis van gerechtvaardigd belang kun je bezwaar maken. Rechten zijn niet onbeperkt: wij kunnen bepaalde gegevens moeten bewaren vanwege de fiscale bewaarplicht of een concrete rechtsvordering. Als wij een verzoek niet geheel uitvoeren, lichten wij dat toe."
+      },
+      {
+        "type": "paragraph",
+        "text": "Stuur een verzoek naar info@rechtbanktekeningen.nl. Wij reageren binnen één maand. Bij complexe verzoeken kunnen wij die termijn met twee maanden verlengen; daarover informeren wij je tijdig. Wij kunnen om aanvullende informatie vragen om je identiteit te controleren. Stuur niet uit eigen beweging een kopie van een identiteitsbewijs."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deel B — Personen op tekeningen en in de catalogus"
+      },
+      {
+        "type": "heading",
+        "text": "9. Waarom verwerken wij deze gegevens?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rechtszaken worden in Nederland in beginsel in het openbaar behandeld. Verslaggeving daarover draagt bij aan de controle op de rechtspraak en het vertrouwen daarin. Omdat van"
+      },
+      {
+        "type": "paragraph",
+        "text": "verdachten in strafzaken in de regel geen beeldopnamen mogen worden gemaakt, zijn rechtbanktekeningen vaak het enige beeld dat de pers van een zitting kan publiceren."
+      },
+      {
+        "type": "paragraph",
+        "text": "Beeldrechtbank stelt deze tekeningen beschikbaar aan nieuwsmedia en journalisten. Daarvoor bevat de catalogus bij elke tekening een beperkte omschrijving, zodat de tekening aan de juiste zaak en zitting kan worden gekoppeld. Namen en andere persoonsgegevens worden alleen opgenomen voor zover dat daarvoor nodig is."
+      },
+      {
+        "type": "heading",
+        "text": "10. Welke gegevens en waar komen zij vandaan?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Het gaat om de tekening zelf, waarop een persoon herkenbaar kan zijn afgebeeld, en om catalogusgegevens zoals (een deel van) de naam van een verdachte of andere procesdeelnemer, de zittingsdatum, de rechtbank en een korte zaakomschrijving. Dit kunnen strafrechtelijke persoonsgegevens zijn."
+      },
+      {
+        "type": "paragraph",
+        "text": "De gegevens zijn afkomstig van eigen waarneming tijdens openbare zittingen en van rechtmatig voor het beoogde doel beschikbare informatie, waaronder zittingsinformatie die aan de pers wordt verstrekt en eerdere openbare berichtgeving. Aan de pers verstrekte informatie is niet alleen daardoor zonder beperkingen openbaar of geschikt voor verdere verspreiding."
+      },
+      {
+        "type": "heading",
+        "text": "11. Juridisch kader"
+      },
+      {
+        "type": "paragraph",
+        "text": "Beeldrechtbank beoogt de catalogus te verwerken voor uitsluitend journalistieke doeleinden en ten behoeve van artistieke uitdrukkingsvormen. Zij beroept zich daarvoor, voor zover aan de wettelijke voorwaarden is voldaan, op artikel 85 AVG en artikel 43 UAVG. De beoordeling ziet op het concrete doel, de noodzaak en de wijze van verwerken. Een perskaart, de openbaarheid van een zitting of verkoop van een tekening bepaalt dit niet op zichzelf."
+      },
+      {
+        "type": "note",
+        "text": "[OPEN JURIDISCHE VASTSTELLING: bevestig vóór publicatie de toepasselijke artikel 6-grondslag, de precieze werking van artikel 10 AVG en de journalistieke/artistieke uitzondering per catalogusverwerking. Leg vast welke verplichtingen wel en niet gelden. De uitzondering wordt niet zonder meer toegepast op accountbeheer, facturatie, gebruikerslogging of andere niet-journalistieke verwerking.]"
+      },
+      {
+        "type": "paragraph",
+        "text": "De uitzondering is geen vrijbrief. Noodzaak, evenredigheid, belangen en maatregelen worden gedocumenteerd in de belangenafweging/DPIA. Dat document onderbouwt de beoordeling, maar vormt niet op zichzelf bewijs dat iedere verwerking rechtmatig is. Ook bij toepasselijkheid van een uitzondering blijven relevante privacybelangen en zorgvuldigheidsnormen meewegen."
+      },
+      {
+        "type": "note",
+        "text": "[OPEN: datum vaststelling belangenafweging, verantwoordelijke en volgende herziening invullen na beoordeling en uitvoering van vereiste maatregelen.]"
+      },
+      {
+        "type": "heading",
+        "text": "12. Waarborgen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Besloten toegang. De catalogus is alleen toegankelijk voor goedgekeurde accounts van journalisten met een erkende perskaart en van redacties van journalistieke media. Geheimhouding. Gebruikers zijn contractueel verplicht de catalogusgegevens vertrouwelijk te behandelen, op straffe van een boete. De catalogus is geen kant-en-klaar bijschrift: of en hoe een betrokkene in een publicatie wordt genoemd, beslist de redactie zelf. Zo min mogelijk gegevens. Wij nemen niet meer identificerende informatie op dan nodig is om een tekening aan de juiste zaak te koppelen. Het gekozen beleid is geen identificerende namen van slachtoffers, getuigen, minderjarigen en personen met een afgeschermde identiteit op te nemen. Dit vereist controle van alle gegevensvelden, vrije tekst, bestandsnamen en metadata, ook bij nieuwe imports. De aangeleverde broncatalogus moet op dit punt nog volledig worden nagelopen. Correctie en afscherming. Wij beoordelen verzoeken, wijzigingen zoals een vrijspraak, rechterlijke beperkingen en fouten op hun gevolgen voor actualiteit, identificatie en verder gebruik. Bij een relevante correctie, afscherming of gebruiksbeperking beoordelen wij welke afnemers geïnformeerd moeten worden; waar nodig om risico’s te voorkomen doen wij dit zo spoedig mogelijk. Een vrijspraak leidt niet zonder meer tot verwijdering van ieder historisch beeld. Beveiliging. Zie artikel 15."
+      },
+      {
+        "type": "heading",
+        "text": "13. Een verzoek als betrokkene"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ben je afgebeeld op een tekening of word je in de catalogus genoemd, dan kun je ons vragen stellen of een verzoek doen. Je hebt daarvoor geen account nodig en hoeft het portal niet te"
+      },
+      {
+        "type": "paragraph",
+        "text": "kunnen inzien. Je kunt ons vragen:"
+      },
+      {
+        "type": "paragraph",
+        "text": "welke gegevens wij over jou hebben; onjuiste of verouderde gegevens te corrigeren, bijvoorbeeld na een vrijspraak; een tekening of gegevens af te schermen of te verwijderen, bijvoorbeeld vanwege je veiligheid of een beslissing van de rechter."
+      },
+      {
+        "type": "paragraph",
+        "text": "Je kunt het verzoek zelf indienen of via je advocaat, per e-mail aan info@rechtbanktekeningen.nl met als onderwerp \"Verzoek betrokkene\". Vermeld zo mogelijk de zaak, de zittingsdatum of het beeldnummer en wat je vraagt. Stuur geen kopie van een identiteitsbewijs mee; als wij meer informatie nodig hebben om je verzoek te kunnen beoordelen, vragen wij daarom."
+      },
+      {
+        "type": "paragraph",
+        "text": "Voor zover de juridisch vastgestelde journalistieke uitzondering wettelijke rechten beperkt, behandelen wij verzoeken daarnaast volgens de hieronder beschreven zorgvuldigheidsprocedure. Waar wettelijke rechten wel gelden, respecteren wij de daarvoor geldende vereisten en termijnen. Wij behandelen verzoeken toch inhoudelijk en lichten onze beslissing toe. Wij reageren binnen vier weken. Wij behandelen spoedeisende meldingen met voorrang. Bij een concreet onmiddellijk risico of toepasselijk rechterlijk verbod beoordelen wij zonder onnodige vertraging welke voorlopige maatregelen nodig zijn. Een voorlopige afscherming loopt niet vooruit op de definitieve beslissing."
+      },
+      {
+        "type": "note",
+        "text": "[OPEN JURIDISCH BESLUIT: bevestig wanneer individuele informatieverstrekking achterwege mag blijven en hoe de openbare verklaring zich verhoudt tot eventuele wettelijke informatieplichten. Een algemene verklaring vervangt individuele informatie niet automatisch.]"
+      },
+      {
+        "type": "heading",
+        "text": "14. Bewaartermijn"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tekeningen en catalogusgegevens worden bewaard zolang zij relevant kunnen zijn voor journalistieke verslaggeving, ook als archief van rechtbankverslaggeving. Gegevens worden eerder gecorrigeerd, afgeschermd of verwijderd als daartoe aanleiding bestaat, zoals hierboven beschreven."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deel C — Algemeen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wij beoordelen de noodzaak van identificerende gegevens en de actualiteit van begeleidende informatie periodiek en bij concrete signalen. Een onbekende zaakstatus wordt niet als bevestigde actuele status voorgesteld. De frequentie, verantwoordelijke, bronnen en criteria voor herbeoordeling worden nog vastgesteld. De archieffunctie rechtvaardigt niet zonder afzonderlijke afweging onbeperkte bewaring van ieder identificerend detail."
+      },
+      {
+        "type": "heading",
+        "text": "15. Beveiliging"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wij gebruiken persoonlijke accounts, e-mailbevestiging vóór handmatige goedkeuring, bedrijfskoppelingen, beperkte beheerrechten en versleutelde verbindingen. Originelen en previews worden via gecontroleerde toegang aangeboden. Koppelingen met externe diensten worden serverzijdig beheerd. E-mailbevestiging is geen garantie tegen accountovername en geen bewijs van journalistieke bevoegdheid."
+      },
+      {
+        "type": "note",
+        "text": "[OPEN MAATREGELEN: journalistieke toelatingscontrole en jaarlijkse hercontrole organiseren; MFA ten minste voor beheerders beoordelen; intrekken van toegang, vertrek bij een redactie, sessies en account-herstel regelen. Logging, rate limiting, schone metadata, voorwaardenacceptatie en automatische bewaartermijnen zijn nog niet volledig ingevoerd. De definitieve verklaring beschrijft alleen maatregelen die daadwerkelijk worden toegepast.]"
+      },
+      {
+        "type": "paragraph",
+        "text": "Meld een vermoedelijk datalek of onbedoelde openbaarmaking zo snel mogelijk bij info@rechtbanktekeningen.nl, met niet meer gevoelige informatie dan nodig. Wanneer daarvoor een wettelijke meldplicht geldt, melden wij een datalek zonder onredelijke vertraging en zo mogelijk uiterlijk 72 uur nadat wij ervan kennis hebben genomen bij de bevoegde toezichthouder. Betrokkenen informeren wij waar dat wettelijk vereist is. Een melding na 72 uur wordt gemotiveerd. De juridische toepassing op catalogusverwerking en gebruikersgegevens wordt onderscheiden."
+      },
+      {
+        "type": "heading",
+        "text": "16. Geautomatiseerde besluiten en klachten"
+      },
+      {
+        "type": "paragraph",
+        "text": "De goedkeuring van accountaanvragen gebeurt door een beheerder. Het portal neemt geen uitsluitend geautomatiseerde besluiten met rechtsgevolgen of vergelijkbare wezenlijke gevolgen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Heb je een klacht, neem dan contact met ons op. Je kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens via autoriteitpersoonsgegevens.nl."
+      },
+      {
+        "type": "heading",
+        "text": "17. Wijzigingen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wij vermelden de datum en versie van deze verklaring. Bij relevante wijzigingen informeren wij gebruikers op passende wijze. Een wijziging van deze verklaring vervangt geen toestemming waar die wettelijk vereist is."
+      },
+      {
+        "type": "paragraph",
+        "text": "Concept 2.2 — 1 december 2026. Definitieve versie en ingangsdatum volgen na vaststelling; dit concept is openbaar ter inzage en nog niet definitief vastgesteld."
+      }
+    ]
+  },
+  "gebruiksvoorwaarden": {
+    "title": "Gebruiksvoorwaarden Beeldrechtbank",
+    "version": "2.2",
+    "date": "1 december 2026",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "**Conceptversie 2.2 — 1 december 2026. Rechtstreeks bijgewerkte versie van het aangeleverde concept. Ter beoordeling door Nicole en haar juridisch adviseur; nog niet vastgesteld.**"
+      },
+      {
+        "type": "paragraph",
+        "text": "De oorspronkelijke structuur en relevante bepalingen zijn behouden en inhoudelijk aangevuld. Interne notities tussen blokhaken zijn geen definitieve openbare clausules. OPEN BESLUIT/JURIDISCHE CONTROLE markeert nog te bevestigen keuzes; INVOERINGSSTATUS en BESLOTEN, NOG NIET INGEVOERD onderscheiden de huidige techniek van het beoogde beleid. Verwijder deze notities pas na de betreffende beslissing of aantoonbare invoering. Dit document wordt als concept ter inzage gepubliceerd."
+      },
+      {
+        "type": "heading",
+        "text": "1. Aanbieder, doel en toepasselijkheid"
+      },
+      {
+        "type": "paragraph",
+        "text": "Beeldrechtbank is het besloten beeldportal van Nicole van den Hout, handelend onder de naam Nicole van den Hout (eenmanszaak), met als geregistreerd adres Kwikstaartlaan 42 Box C 2794, 3704 GS Zeist, ingeschreven bij de Kamer van Koophandel onder nummer 52547507. Contact: info@rechtbanktekeningen.nl. Btw-identificatienummer: NL001700497B66. Beeldrechtbank is de naam van dit portal en deze dienst en is geen onderdeel van de Rechtspraak of van een andere overheidsinstantie."
+      },
+      {
+        "type": "paragraph",
+        "text": "Het portal is de distributievoorziening voor journalistieke rechtbankverslaggeving. Het stelt nieuwsmedia en journalisten in staat om rechtbanktekeningen van openbare zittingen te vinden, te selecteren en voor publicatie in licentie te nemen, vergelijkbaar met een persbureau. Het portal is uitsluitend bestemd voor journalistiek gebruik (artikel 2)."
+      },
+      {
+        "type": "paragraph",
+        "text": "In deze voorwaarden wordt verstaan onder:"
+      },
+      {
+        "type": "paragraph",
+        "text": ""
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Klant:** de journalistieke organisatie of zelfstandig journalist die een overeenkomst met Beeldrechtbank sluit en aan wie gebruiksrechten worden verleend; "
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Gebruiker:** de natuurlijke persoon die met een goedgekeurd persoonlijk account namens een Klant het portal gebruikt. Een zelfstandig journalist is zowel Klant als Gebruiker; "
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Catalogusinformatie:** alle niet-openbaar toegankelijke informatie in het portal over tekeningen, zaken en betrokkenen, zoals omschreven in artikel 3; "
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Tekening:** een in het portal aangeboden rechtbanktekening, met inbegrip van previews en downloadbestanden."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Deze voorwaarden gelden voor het aanvragen en gebruiken van een account, het raadplegen van de catalogus, het plaatsen van bestellingen en het downloaden en gebruiken van tekeningen. Afwijkende afspraken gelden alleen wanneer die schriftelijk met Nicole zijn overeengekomen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bij een verschil tussen deze algemene voorwaarden en een uitdrukkelijk bevestigde afspraak over een specifieke tekening, geldt voor die tekening de specifieke afspraak. Aanvaarding van deze voorwaarden vervangt niet de afzonderlijke akkoordverklaring bij een bestelling."
+      },
+      {
+        "type": "paragraph",
+        "text": "De Klant staat ervoor in dat zijn Gebruikers deze voorwaarden naleven. De Klant is jegens Beeldrechtbank aansprakelijk voor het handelen en nalaten van zijn Gebruikers als voor eigen handelen. Een Gebruiker die namens een Klant een bestelling bevestigt, verklaart bevoegd te zijn de Klant daaraan te binden."
+      },
+      {
+        "type": "heading",
+        "text": "2. Toelating, account en toegang"
+      },
+      {
+        "type": "paragraph",
+        "text": "Toegang tot het portal wordt uitsluitend verleend aan:"
+      },
+      {
+        "type": "paragraph",
+        "text": "natuurlijke personen met een geldige perskaart van de Nederlandse Vereniging van Journalisten (NVJ) of de Internationale Federatie van Journalisten (IFJ), een geldige politie-perskaart of een lidmaatschap van De Buitenlandse Pers Vereniging (BPV); en redacties van journalistieke media, zoals dagbladen, omroepen, nieuwswebsites, persbureaus, tijdschriften en actualiteiten- of documentaireprogramma's. Gebruikers namens zo'n redactie zijn medewerkers die journalistiek werk verrichten, wat de hoofdredactie of een daartoe bevoegde leidinggevende bevestigt."
+      },
+      {
+        "type": "paragraph",
+        "text": "Advocatenkantoren, procespartijen, communicatie- en pr-bureaus, bedrijven en andere organisaties worden niet toegelaten wanneer zij het portal niet gebruiken voor journalistieke publicatie. In twijfelgevallen beslist Beeldrechtbank aan de hand van het beoogde gebruik; doorslaggevend is of de tekeningen worden gebruikt voor journalistieke publicatie."
+      },
+      {
+        "type": "paragraph",
+        "text": "Een account is persoonlijk. Na een accountaanvraag ontvangt de aanvrager een link om het opgegeven e-mailadres te bevestigen. Daarna beoordeelt Beeldrechtbank de aanvraag, de organisatie en de bevoegdheid van de aanvrager. Toegang tot de catalogus ontstaat pas nadat het e-mailadres is bevestigd, de aanvraag is goedgekeurd en het account aan de juiste organisatie is gekoppeld. E-mailbevestiging houdt geen automatische toelating in."
+      },
+      {
+        "type": "paragraph",
+        "text": "Beeldrechtbank kan bij de aanvraag en daarna bewijs verlangen dat aan de toelatingscriteria wordt voldaan, zoals inzage in een geldige perskaart of een bevestiging van de redactie, en aanvullende informatie om identiteit, organisatie en bevoegdheid te controleren. Zij beperkt de vastlegging van die controle tot wat noodzakelijk is en vraagt niet standaard om een kopie van een identiteitsbewijs of perskaart."
+      },
+      {
+        "type": "note",
+        "text": "[OPEN BESLUIT: bevestig de toelatingscriteria, minimale bewijsregistratie en jaarlijkse hercontrole. Leg beoordelaar, datum, uitkomst en zo nodig geldigheidsdatum vast. Een e-mailbevestiging is geen bewijs van persstatus of identiteit. De huidige aanmelding vraagt een Nederlands KvK-nummer; bevestig of dit bij alle beoogde afnemers past.]"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bevoegde beheerders en noodzakelijke technische dienstverleners kunnen voor het beheer van de dienst toegang hebben voor zover hun werkzaamheden dat vereisen. Deze toegang is gescheiden van klanttoegang en gebonden aan passende bevoegdheden en vertrouwelijkheid."
+      },
+      {
+        "type": "paragraph",
+        "text": "De Gebruiker gebruikt het portal en de Catalogusinformatie uitsluitend voor het selecteren en verkrijgen van tekeningen voor journalistieke publicatie door of namens de Klant."
+      },
+      {
+        "type": "paragraph",
+        "text": "De Gebruiker verstrekt juiste en actuele gegevens en meldt wijzigingen in organisatie, bevoegdheid of contactgegevens. Inloggegevens mogen niet worden gedeeld. De Gebruiker neemt redelijke maatregelen tegen onbevoegde toegang en meldt vermoedelijk misbruik direct bij Beeldrechtbank. Het is niet toegestaan anderen via het eigen account toegang te geven."
+      },
+      {
+        "type": "paragraph",
+        "text": "Toegang eindigt wanneer de Gebruiker of de Klant niet langer aan de toelatingscriteria voldoet, bijvoorbeeld bij verlies van een perskaart of vertrek uit de redactie. De Gebruiker meldt dit direct en stopt met het gebruik van de toegang. Gebruiksrechten van een Klant gaan niet automatisch mee naar een andere werkgever of opdrachtgever."
+      },
+      {
+        "type": "heading",
+        "text": "3. Vertrouwelijkheid van de Catalogusinformatie"
+      },
+      {
+        "type": "paragraph",
+        "text": "Alle niet-openbaar toegankelijke informatie in het portal is vertrouwelijk. Dit geldt uitdrukkelijk voor namen van verdachten en andere betrokkenen, zoekvelden, zaakomschrijvingen, zittingsgegevens, interne bestandsnamen en combinaties van gegevens waarmee personen of zaken kunnen worden geïdentificeerd."
+      },
+      {
+        "type": "paragraph",
+        "text": "De Catalogusinformatie dient om tekeningen aan de juiste zaak en zitting te koppelen, zodat bevoegde Gebruikers tekeningen kunnen vinden, herkennen en selecteren. Namen en andere persoonsgegevens worden alleen opgenomen voor zover dat daarvoor nodig is. De vertrouwelijkheid is een zorgvuldigheidsmaatregel ter bescherming van betrokkenen. De catalogus is een hulpmiddel bij journalistieke publicatie en geen kant-en-klaar bijschrift. Of en hoe een betrokkene in een publicatie wordt genoemd, is een eigen redactionele afweging van de Klant."
+      },
+      {
+        "type": "paragraph",
+        "text": "Het is verboden de Catalogusinformatie vanuit het portal openbaar te maken, te delen, door te sturen, te kopiëren naar openbare systemen of anderszins beschikbaar te stellen aan derden. Dit verbod geldt ook voor screenshots, exports, gekopieerde tekst,"
+      },
+      {
+        "type": "paragraph",
+        "text": "gedeelde zoekresultaten en informatie die in bestandsnamen is opgenomen. Gebruik van een tekening geeft geen recht om de bijbehorende vertrouwelijke persoonsgegevens te publiceren."
+      },
+      {
+        "type": "paragraph",
+        "text": "Voor zover intern overleg noodzakelijk is voor het selecteren of gebruiken van een tekening, mag alleen het strikt noodzakelijke worden besproken met personen binnen dezelfde redactie die zelf tot deze informatie bevoegd zijn en aan dezelfde vertrouwelijkheid zijn gebonden. Persoonsgegevens mogen niet worden rondgestuurd als een beeldnummer of neutrale omschrijving volstaat. Upload de Catalogusinformatie niet naar externe AI-diensten, trainingsdatasets, openbare samenwerkingsomgevingen of andere diensten die niet voor dit doel zijn toegestaan."
+      },
+      {
+        "type": "paragraph",
+        "text": "De vertrouwelijkheid geldt ook na beëindiging van het account of de overeenkomst. Verstrekking die wettelijk verplicht is of door een bevoegde autoriteit wordt verlangd, blijft mogelijk voor zover die verplichting dat vereist. De Klant informeert Beeldrechtbank daar vooraf over wanneer dat wettelijk is toegestaan."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deze afspraak verhindert niet dat een Gebruiker informatie gebruikt die aantoonbaar onafhankelijk en rechtmatig uit een andere bron is verkregen, zoals eigen waarneming tijdens een openbare zitting. Het portal zelf mag daarvoor echter niet als bron of bevestiging worden gebruikt. De Klant blijft verantwoordelijk voor de rechtmatigheid van elke eigen publicatie."
+      },
+      {
+        "type": "paragraph",
+        "text": "Boete. Bij schending van dit artikel door de Klant of een van zijn Gebruikers verbeurt de Klant, zonder dat een ingebrekestelling nodig is, een direct opeisbare boete van € 5.000 per overtreding, vermeerderd met € 500 voor iedere dag dat de overtreding voortduurt, tot een maximum van € 50.000 per overtreding. Iedere afzonderlijke openbaarmaking of verstrekking geldt als een afzonderlijke overtreding. De boete komt niet in de plaats van schadevergoeding: Beeldrechtbank behoudt het recht op nakoming en op vergoeding van de werkelijke schade voor zover die de boete overtreft."
+      },
+      {
+        "type": "paragraph",
+        "text": "De geheimhoudingsplicht laat de uitdrukkelijk verleende licentie voor publicatie van de Tekening onverlet. Bij die publicatie mogen de overeengekomen credit en het daarvoor bestemde beeldnummer worden gebruikt. Dit verleent geen recht om andere vertrouwelijke Catalogusinformatie te publiceren of mee te leveren. De Klant controleert dat geen vertrouwelijke velden, screenshots of oorspronkelijke bestandsnamen worden meegestuurd."
+      },
+      {
+        "type": "note",
+        "text": "[OPEN JURIDISCHE CONTROLE: bevestig het boetebeding van € 5.000 plus € 500 per dag en maximaal € 50.000 per overtreding. Het maximum geldt nu per overtreding, niet voor alle overtredingen samen. Werk uit hoe samenhangende handelingen worden geteld, hoe een voortdurende schending eindigt, hoe boete en schadevergoeding samenlopen en wie de Klant rechtsgeldig bindt. Accountlogging is geen automatisch bewijs dat de accounthouder zelf een lek veroorzaakte.]"
+      },
+      {
+        "type": "heading",
+        "text": "4. Zorgvuldigheid, correctie en afscherming"
+      },
+      {
+        "type": "paragraph",
+        "text": "De vermelding van een persoon of zaak in de catalogus houdt geen oordeel in over schuld, bewezenverklaring of de actuele stand van een procedure. Een verdachte kan zijn vrijgesproken, een zaak kan zijn gewijzigd of een vermelding kan onvolledig zijn. Gegevens kunnen verouderd zijn."
+      },
+      {
+        "type": "paragraph",
+        "text": "De Klant controleert zelfstandig de actualiteit, de juiste identificatie, toepasselijke publicatiebeperkingen en de journalistieke zorgvuldigheid die voor het beoogde gebruik geldt. Besteed extra aandacht aan minderjarigen, slachtoffers, afgeschermde identiteiten en het onderscheid tussen verdenking en veroordeling."
+      },
+      {
+        "type": "paragraph",
+        "text": "Een melding van een mogelijke fout, een onterechte identificatie of een privacyrisico kan worden gestuurd naar info@rechtbanktekeningen.nl, bij voorkeur met het beeldnummer. Beeldrechtbank beoordeelt zo'n melding en kan gegevens corrigeren of een tekening afschermen. Een vrijspraak leidt tot een beoordeling van actualiteit en zorgvuldigheid en niet zonder meer tot verwijdering van ieder historisch beeld."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kennisgeving van correctie of afscherming. Bij een relevante correctie, afscherming of gebruiksbeperking beoordeelt Beeldrechtbank welke afnemers moeten worden geïnformeerd. Waar dat nodig is om onjuiste identificatie, onrechtmatige publicatie of een veiligheidsrisico te voorkomen, informeert zij die afnemers zo spoedig mogelijk. De kennisgeving vermeldt welke Tekening en welk gebruik zijn geraakt en welke actie wordt verlangd, met zo min mogelijk persoonsgegevens. Vanaf ontvangst van die kennisgeving gebruikt de Klant de tekening of de betrokken informatie niet opnieuw in nieuwe publicaties, tenzij in de kennisgeving anders is aangegeven. Publicaties die vóór de kennisgeving rechtmatig zijn verschenen, hoeven niet uit het archief te worden verwijderd, tenzij een wettelijke verplichting, een rechterlijke beslissing of een zwaarwegend belang van een betrokkene dat"
+      },
+      {
+        "type": "paragraph",
+        "text": "vereist; in dat geval werkt de Klant redelijkerwijs mee. Is de afscherming het gevolg van een fout van Beeldrechtbank, dan overleggen partijen over een vervangende tekening of een passende vergoeding."
+      },
+      {
+        "type": "note",
+        "text": "[INVOERINGSSTATUS: leg vóór ingebruikname de correctie-, kennisgevings- en spoedprocedure vast, met verantwoordelijke, vervanging bij afwezigheid en een geteste mogelijkheid om levering tijdelijk te blokkeren. Bij een onmiddellijk publicatieverbod of acuut veiligheidsrisico kan eerder ingrijpen nodig zijn dan een gewone reactietermijn.]"
+      },
+      {
+        "type": "heading",
+        "text": "5. Auteursrecht en overige rechten"
+      },
+      {
+        "type": "paragraph",
+        "text": "De tekeningen zijn auteursrechtelijk beschermd. Het auteursrecht berust bij Nicole van den Hout, tenzij bij een tekening uitdrukkelijk anders is vermeld. Voor zover beschermd, berusten ook de rechten op teksten, vormgeving en samenstelling van de catalogus bij de betreffende rechthebbenden."
+      },
+      {
+        "type": "paragraph",
+        "text": "Het bekijken, bestellen, betalen of downloaden van een bestand draagt geen auteursrecht over. De Klant verkrijgt uitsluitend het uitdrukkelijk overeengekomen gebruiksrecht. Een downloadmogelijkheid is geen toestemming voor onbeperkte verspreiding."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gebruik bij een toegestane publicatie de naamsvermelding © Nicole van den Hout, tenzij schriftelijk anders afgesproken. Verwijder geen handtekening, auteursrechtvermelding of andere rechteninformatie. De persoonlijkheidsrechten van de maker blijven van toepassing."
+      },
+      {
+        "type": "paragraph",
+        "text": "Het zonder toestemming kopiëren of systematisch verzamelen van de catalogus, geautomatiseerd downloaden, scrapen, doorverkopen, aanbieden als beeldbestand of opnemen in een beeldbank van derden is verboden. Ook gebruik voor AI-training, modelontwikkeling of datasets valt niet onder het gebruiksrecht."
+      },
+      {
+        "type": "paragraph",
+        "text": "Voorbehoud tekst- en datamining. Beeldrechtbank behoudt zich uitdrukkelijk alle rechten voor ten aanzien van tekst- en datamining als bedoeld in artikel 15o van de Auteurswet en artikel 4 van Richtlijn (EU) 2019/790. Het voorbehoud wordt ook machineleesbaar ingericht voor de daarvoor aangewezen portalonderdelen en downloadbestanden. Het is een rechtenverklaring en geen garantie dat technisch kopiëren onmogelijk is. Voor wettelijk niet uitsluitbare uitzonderingen blijft de wet gelden."
+      },
+      {
+        "type": "note",
+        "text": "[INVOERINGSSTATUS: machineleesbaar miningvoorbehoud is besloten maar nog niet in productie ingevoerd. Voor bestanden wordt het gestandaardiseerde veld XMP-plus:DataMining gebruikt met de waarde http://ns.useplus.org/ldf/vocab/DMI-PROHIBITED. Publiceer een formulering in de tegenwoordige tijd pas na technische verificatie. De wettelijke reikwijdte en niet-uitsluitbare uitzonderingen worden door de adviseur bevestigd.]"
+      },
+      {
+        "type": "heading",
+        "text": "6. Omvang van het gebruiksrecht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Het gebruiksrecht is niet-exclusief en niet-overdraagbaar. Het geldt voor de bestellende Klant, de gekozen tekening en het bij de bestelling bevestigde gebruiksdoel. Andere toepassingen, andere organisaties en overdracht aan derden vereisen een afzonderlijke afspraak."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tenzij bij de bestelling anders is vermeld, omvatten de gebruiksdoelen:"
+      },
+      {
+        "type": "paragraph",
+        "text": ""
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Online:** publicatie op eigen websites, apps en nieuwsbrieven van de Klant en via eigen accounts van de Klant op sociale media en videoplatforms;"
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Print:** publicatie in eigen gedrukte uitgaven van de Klant, met inbegrip van de digitale replica (e-paper) van die uitgave;"
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "**TV:** uitzending in programma's van de Klant, met inbegrip van het terugkijken van die uitzending via eigen kanalen van de Klant."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Gebruik als advertentie, in promotie van de Klant zelf, als merchandise of in een niet- journalistieke context valt buiten het gebruiksrecht."
+      },
+      {
+        "type": "paragraph",
+        "text": "Duur en archief. Het gebruiksrecht geldt voor onbepaalde tijd binnen het bevestigde doel, voor berichtgeving over de zaak waarop de tekening betrekking heeft. Binnen het bij de bestelling bevestigde gebruiksdoel is herhaald gebruik door dezelfde Klant toegestaan, met inachtneming van uitdrukkelijk overeengekomen beperkingen per Tekening. Opnieuw downloaden breidt het gebruiksrecht niet uit en leidt op zichzelf niet tot een nieuwe bestelling of factuur."
+      },
+      {
+        "type": "note",
+        "text": "[OPEN BESLUIT: de voorafgaande zin sluit aan bij de huidige besteltekst “Herhaald gebruik door hetzelfde bedrijf”. Bevestig of een beperking tot dezelfde zaak wordt beoogd en of Online/Print/TV, e-paper, sociale media en terugkijken zo zijn bedoeld. Een nieuwe beperking mag bestaande gebruiksrechten niet stilzwijgend aantasten.] Een rechtmatig verschenen publicatie mag in het (online) archief van de"
+      },
+      {
+        "type": "paragraph",
+        "text": "Klant beschikbaar blijven, behoudens artikel 4. Het gebruiksrecht geldt wereldwijd voor zover dat inherent is aan het bevestigde gebruiksdoel."
+      },
+      {
+        "type": "paragraph",
+        "text": "Levering aan een drukker, productiebedrijf of andere uitvoerende dienstverlener mag uitsluitend voor zover noodzakelijk voor het toegestane gebruik namens de Klant. De dienstverlener verkrijgt geen zelfstandig gebruiksrecht en mag het bestand niet voor andere doeleinden bewaren of gebruiken. Dit is geen toestemming om vertrouwelijke Catalogusinformatie mee te leveren."
+      },
+      {
+        "type": "paragraph",
+        "text": "Technisch noodzakelijke aanpassing van formaat, resolutie of kleurprofiel is toegestaan wanneer de tekening daardoor niet inhoudelijk verandert. Inhoudelijke bewerking, het verwijderen van een handtekening, misleidende uitsneden en een presentatie die de maker of het werk kan schaden, zijn niet toegestaan zonder voorafgaande schriftelijke toestemming."
+      },
+      {
+        "type": "paragraph",
+        "text": "Een auteursrechtelijke licentie geeft geen vrijstelling van privacyregels, portretrecht, publicatieverboden of andere rechten van betrokkenen. Voor gebruik buiten de bevestigde licentie kan contact worden opgenomen met Beeldrechtbank."
+      },
+      {
+        "type": "heading",
+        "text": "7. Bestellen, tarieven en facturatie"
+      },
+      {
+        "type": "paragraph",
+        "text": "Voor bevestiging toont het portal de tekening, het gebruiksdoel, het toepasselijke tarief en de btw. De Gebruiker controleert deze gegevens, de Klant en een eventuele referentie of PO-code. Door de bestelling te bevestigen verklaart de Gebruiker namens de genoemde Klant bevoegd te zijn en in te stemmen met het getoonde gebruiksrecht en de betalingsverplichting."
+      },
+      {
+        "type": "paragraph",
+        "text": "De bestelling wordt vastgelegd met de gekozen toepassing, prijs en akkoordverklaring. Een technische foutmelding geldt niet automatisch als bevestiging van een bestelling. Bij twijfel controleert de Gebruiker het besteloverzicht of neemt contact op voordat opnieuw wordt besteld."
+      },
+      {
+        "type": "paragraph",
+        "text": "Facturatie verloopt afzonderlijk via Moneybird. Betaling geschiedt volgens de instructies en binnen de termijn die op de factuur staan. Een PO-code of interne inkoopprocedure van de Klant wijzigt de betalingsverplichting niet, tenzij schriftelijk anders is overeengekomen. Meld bezwaren tegen een factuur zo spoedig mogelijk, met vermelding van het bestel- en factuurnummer."
+      },
+      {
+        "type": "paragraph",
+        "text": "Een nieuw gebruiksdoel kan een nieuwe bestelling en een nieuw tarief vereisen. Alleen het opnieuw downloaden binnen een al verkregen gebruiksrecht leidt niet tot een nieuwe bestelling of extra factuur. Een wijziging van algemene tarieven wijzigt niet achteraf het bedrag van een reeds bevestigde bestelling."
+      },
+      {
+        "type": "heading",
+        "text": "8. Previews, originelen en beschikbaarheid"
+      },
+      {
+        "type": "paragraph",
+        "text": "Voorvertoningen kunnen kleiner zijn dan het origineel en een watermerk bevatten. Zij zijn uitsluitend bedoeld voor selectie en beoordeling; publicatie van een preview of het verwijderen van het previewwatermerk is niet toegestaan zonder afzonderlijke toestemming."
+      },
+      {
+        "type": "paragraph",
+        "text": "Een tekening die als alleen ter inzage is aangemerkt, mag niet via omwegen worden verkregen of voor publicatie worden gebruikt. Bestanden worden beschikbaar gesteld binnen de technische mogelijkheden van het portal. Beeldrechtbank kan onderhoud uitvoeren, fouten herstellen of tekeningen tijdelijk afschermen."
+      },
+      {
+        "type": "paragraph",
+        "text": "De Klant bewaart zelf een passende kopie van rechtmatig verkregen bestanden en de bijbehorende gebruiksafspraak. Beeldrechtbank geeft geen onbeperkte bewaargarantie voor de beschikbaarheid van een downloadlink. Een rechtmatig verkregen gebruiksrecht vervalt niet uitsluitend doordat het portal tijdelijk niet beschikbaar is."
+      },
+      {
+        "type": "note",
+        "text": "[BESLOTEN, NOG NIET INGEVOERD: het externe beeldnummer en de downloadbestandsnaam worden door Beeldrechtbank vastgesteld op basis van de door Edwin bepaalde oude–nieuwe naamkoppeling. Beoogde vorm: ddmmyyyy Voornaam InitiaalAchternaam versie.extensie. De interne beeld-ID en bestaande gebruiksrechten blijven behouden. De naam bevat nog persoonsgegevens en is niet anoniem.]"
+      },
+      {
+        "type": "note",
+        "text": "[BESLOTEN, NOG NIET INGEVOERD: downloadbestanden worden ontdaan van overige inhoudelijke EXIF/IPTC/XMP-metadata en krijgen alleen de vaste beschrijvende set: maker Nicole van den Hout, copyright © Nicole van den Hout, het vastgestelde beeldnummer en de gestandaardiseerde verklaring dat datamining verboden is. Het beeldnummer wordt zonder extensie gebruikt in de daarvoor gekozen titel-/naamvelden. Technische informatie die nodig is voor correcte kleur en resolutie blijft behouden. Deze verwerking wordt per ondersteund bestandsformaat getest en wordt niet als reeds ingevoerd voorgesteld.]"
+      },
+      {
+        "type": "heading",
+        "text": "9. Misbruik, incidenten en beëindiging"
+      },
+      {
+        "type": "paragraph",
+        "text": "Beeldrechtbank kan toegang tijdelijk opschorten wanneer dat nodig is om misbruik, een beveiligingsincident, onbevoegd gebruik of een schending van deze voorwaarden te onderzoeken of te stoppen. Waar mogelijk ontvangt de Gebruiker een toelichting en gelegenheid om het probleem te herstellen. Bij een ernstig of onmiddellijk risico kan direct worden ingegrepen. Bij een ernstige of herhaalde schending van artikel 2, 3 of 5 kan Beeldrechtbank de toegang van de Gebruiker of van alle Gebruikers van de Klant beëindigen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ter bescherming van de Catalogusinformatie wordt zoek- en raadpleeglogging ingericht, naast begrenzing van verzoeken per account en waar nodig per IP-adres. Het doel is beveiliging en onderzoek naar misbruik, niet het volgen van journalistieke interesses, marketing of personeelsbeoordeling. Registratie kan aanwijzingen opleveren maar maakt niet ieder lek met zekerheid herleidbaar. Zie de privacy- en cookieverklaring voor de gegevens en bewaartermijn."
+      },
+      {
+        "type": "note",
+        "text": "[INVOERINGSSTATUS: deze logging, automatische verwijdering en applicatiespecifieke rate limiting zijn nog te bouwen en te testen. Er wordt niet standaard volledige zoektekst bewaard. De gepubliceerde formulering moet op de feitelijk ingevoerde maatregelen aansluiten.]"
+      },
+      {
+        "type": "paragraph",
+        "text": "Meld verlies van inloggegevens, onbedoelde verspreiding van persoonsgegevens of onbevoegd gebruik van tekeningen direct bij info@rechtbanktekeningen.nl. Werk redelijkerwijs mee aan het beperken van de gevolgen en het beëindigen van ongeoorloofd gebruik."
+      },
+      {
+        "type": "paragraph",
+        "text": "Beëindiging van een account heft bestaande betalingsverplichtingen, vertrouwelijkheid en auteursrechtelijke beperkingen niet op. Een bestaand gebruiksrecht wordt niet willekeurig ingetrokken; beëindiging daarvan vereist een daarvoor geldende contractuele of wettelijke grond."
+      },
+      {
+        "type": "heading",
+        "text": "10. Aansprakelijkheid en vrijwaring"
+      },
+      {
+        "type": "paragraph",
+        "text": "Beeldrechtbank spant zich in voor een zorgvuldig beheerd portal, maar kan niet garanderen dat alle beschrijvingen foutloos, volledig of actueel zijn, of dat de dienst ononderbroken beschikbaar is. De Klant blijft verantwoordelijk voor de eigen selectie, verificatie en publicatiebeslissingen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Beperking. De aansprakelijkheid van Beeldrechtbank voor schade die voortvloeit uit of verband houdt met de overeenkomst is per gebeurtenis beperkt tot het bedrag dat voor de betrokken bestelling is gefactureerd, en bedraagt in totaal ten hoogste het bedrag dat de Klant in de twaalf maanden voorafgaand aan de schadeveroorzakende gebeurtenis aan Beeldrechtbank heeft betaald , met een maximum van € … . Beeldrechtbank is niet aansprakelijk voor indirecte schade, waaronder gevolgschade, gederfde winst, reputatieschade en schade die voortvloeit uit publicatiebeslissingen van de Klant."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deze beperkingen gelden niet voor schade die het gevolg is van opzet of bewuste roekeloosheid van Beeldrechtbank, en laten rechten onverlet die wettelijk niet mogen worden uitgesloten. Een vordering tot schadevergoeding vervalt als deze niet binnen twaalf maanden nadat de Klant met de schade bekend werd schriftelijk bij Beeldrechtbank is ingediend."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vrijwaring. De Klant vrijwaart Beeldrechtbank voor aanspraken van derden, waaronder personen die op een tekening zijn afgebeeld of in de Catalogusinformatie worden genoemd, voor zover die aanspraken verband houden met (a) publicatie of ander gebruik van een tekening of informatie door of namens de Klant, (b) gebruik buiten het overeengekomen gebruiksrecht, of (c) een schending van artikel 3 door de Klant of een van zijn Gebruikers. De vrijwaring omvat redelijke kosten van rechtsbijstand. Zij geldt niet voor zover de aanspraak het gevolg is van een fout van Beeldrechtbank, zoals een onjuiste vermelding in de catalogus of het leveren van een tekening ondanks een haar bekende beperking. Beeldrechtbank meldt een aanspraak zo spoedig mogelijk aan de Klant en treft geen schikking zonder overleg met de Klant."
+      },
+      {
+        "type": "note",
+        "text": "[OPEN JURIDISCH/COMMERCIEEL BESLUIT: vul het maximumbedrag in en bevestig de samenloop van de limiet per bestelling, de twaalfmaandenlimiet en het absolute maximum. Regel ook schade zonder betrokken bestelling, aansluiting op eventuele verzekering, de schriftelijke melding/vervaltermijn, de vrijwaring en rechterlijke matiging van boetes. De nog open keuze “€ …” is niet ingevuld.]"
+      },
+      {
+        "type": "heading",
+        "text": "11. Privacy en communicatie"
+      },
+      {
+        "type": "paragraph",
+        "text": "De verwerking van persoonsgegevens wordt toegelicht in de afzonderlijke privacy- en cookieverklaring. Het accepteren van deze gebruiksvoorwaarden is geen toestemming voor marketing, tracking of iedere denkbare verwerking van persoonsgegevens."
+      },
+      {
+        "type": "paragraph",
+        "text": "Berichten over accountbeveiliging, goedkeuring, bestellingen, facturen en kennisgevingen als bedoeld in artikel 4 kunnen nodig zijn voor de uitvoering van de dienstverlening. Eventuele commerciële mail wordt daarvan afzonderlijk behandeld."
+      },
+      {
+        "type": "heading",
+        "text": "12. Versies, wijzigingen en toepasselijk recht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Beeldrechtbank vermeldt bij deze voorwaarden een versienummer en ingangsdatum. Deze voorwaarden worden vóór of bij het sluiten van de overeenkomst beschikbaar gesteld op een wijze waarop de Klant ze kan opslaan en afdrukken. Bij de vastgestelde registratieprocedure wordt vastgelegd welke versie de Gebruiker heeft geaccepteerd en wanneer. Eerdere versies blijven beschikbaar voor zover nodig om bestaande afspraken te kunnen aantonen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wezenlijke wijzigingen worden vooraf op passende wijze aangekondigd. Wanneer nieuwe aanvaarding nodig is, wordt die afzonderlijk gevraagd. Wijzigingen gelden niet stilzwijgend met terugwerkende kracht voor reeds bevestigde prijzen en gebruiksafspraken."
+      },
+      {
+        "type": "paragraph",
+        "text": "Op de overeenkomst is Nederlands recht van toepassing. Partijen proberen een geschil eerst in overleg op te lossen. Als dat niet lukt, wordt het geschil voorgelegd aan de bevoegde rechter van de rechtbank Midden-Nederland, tenzij dwingend recht een andere rechter aanwijst."
+      },
+      {
+        "type": "note",
+        "text": "[INVOERINGSSTATUS: voorwaardenacceptatie wordt nog serverzijdig verplicht en vastgelegd met account-ID, exacte documentversie, datum/tijd en de bijbehorende onveranderbare tekst of controlewaarde. Alleen een vinkje in de browser is onvoldoende. Bestaande gebruikers moeten waar nodig de eerste vastgestelde versie aanvaarden. Documentpagina’s en footer moeten vóór activering zonder inloggen bereikbaar zijn.]"
+      },
+      {
+        "type": "note",
+        "text": "[OPEN: ingangsdatum en definitieve versie na vaststelling invullen. Concept 2.2, 1 december 2026, is nog niet van toepassing verklaard.]"
+      }
+    ]
+  }
+}

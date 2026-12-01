@@ -1,3 +1,4 @@
+import {catalogueAccess} from "../../../../lib/security/catalogue";
 import {
   requireApproved,
   portalOrigin,
@@ -28,6 +29,7 @@ export async function POST(request: Request) {
       purpose = body.get("purpose_id");
     if (!uuid(image) || !uuid(purpose))
       throw new PortalError("Kies een geldige tekening en gebruiksdoel.", 400);
+    await catalogueAccess(request,user.id,"download",{id:image});
     const service = serviceClient(),
       args = { p_user_id: user.id, p_image_id: image, p_purpose_id: purpose };
     const { data: right, error } = await service.rpc(
@@ -87,6 +89,7 @@ export async function POST(request: Request) {
         headers: {
           ...privateHeaders,
           "Content-Type": "text/html; charset=utf-8",
+          ...(error instanceof PortalError && error.status===429?{"Retry-After":"60"}:{}),
         },
       },
     );

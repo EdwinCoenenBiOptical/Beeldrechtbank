@@ -9,6 +9,7 @@ import { uuid } from "../../../../lib/moneybird/server";
 import { normalizeCustomerReference } from "../../../../lib/orders/reference.mjs";
 import { dispatchOrderConfirmation } from "../../../../lib/mail/server";
 const messages: Record<string, string> = {
+  CATALOGUE_RATE_LIMIT: "Je hebt veel prijsverzoeken gedaan. Wacht even en probeer opnieuw.",
   APPROVAL_REQUIRED: "Je account moet eerst worden goedgekeurd.",
   DRAWING_UNAVAILABLE: "Deze tekening is niet beschikbaar.",
   DOWNLOAD_NOT_ALLOWED:
@@ -67,7 +68,7 @@ async function run(data: Record<string, unknown>, confirm: boolean) {
         code
           ? messages[code]
           : "Bestellen is tijdelijk niet beschikbaar. Controleer bij een onzekere uitkomst eerst Mijn account.",
-        code === "QUOTE_CHANGED"
+        code === "CATALOGUE_RATE_LIMIT" ? 429 : code === "QUOTE_CHANGED"
           ? 409
           : code === "APPROVAL_REQUIRED" ||
               code === "DOWNLOAD_NOT_ALLOWED" ||

@@ -35,3 +35,5 @@ select{max-width:100%}.checkfield{margin:18px 0}.pagehead p{line-height:1.7}.sta
 @media(max-width:600px){.account-workspace .toolbar{flex-wrap:wrap;gap:12px}.account-workspace .toolbar .field{max-width:100%}.account-workspace .toolbar select{max-width:100%}}
 
 .invoice-automation{margin:22px 0;background:var(--paper);border-color:#d3ddd2}.invoice-automation h3{margin-top:0}.invoice-automation .consent{margin:18px 0}.invoice-automation>p{max-width:900px;line-height:1.65}
+
+.site-footer{gap:20px;align-items:flex-start}.site-footer nav{display:flex;flex-wrap:wrap;gap:12px 20px;font-size:12px}.site-footer a:hover{text-decoration:underline}.legal-document{max-width:950px;padding-top:35px;padding-bottom:50px}.legal-document p,.legal-document li{line-height:1.75;overflow-wrap:anywhere}.legal-document h1{font-size:34px}.legal-document h2{margin-top:32px;font-size:21px}.legal-note{background:#fff2cc;padding:14px;border-radius:6px}.legal-document code{font-size:.9em}.legal-document .status p{margin-bottom:0}

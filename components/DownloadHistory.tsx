@@ -1,4 +1,5 @@
 "use client";
+import {useHistoryDrawings} from "../lib/catalogue/use-history-drawings";
 import { useEffect, useMemo, useState } from "react";
 import { HistoryThumbnail, hearingDate } from "./HistoryImage";
 import type { Drawing } from "../lib/catalogue/types";
@@ -21,10 +22,6 @@ type Entry = {
 export function DownloadHistory({
   drawings = [], admin = false,
 }: { drawings?: Drawing[]; admin?: boolean } = {}) {
-  const images = useMemo(
-    () => new Map(drawings.map((d) => [String(d.id), d])),
-    [drawings],
-  );
   const [data, setData] = useState<{
       downloads: Entry[];
       has_more: boolean;
@@ -33,6 +30,8 @@ export function DownloadHistory({
     [busy, setBusy] = useState(true),
     [refresh, setRefresh] = useState(0),
     [page, setPage] = useState(1);
+  const historyDrawings=useHistoryDrawings(data?.downloads.map(d=>d.order_items.drawing_id)||[],drawings);
+  const images=useMemo(()=>new Map(historyDrawings.map(d=>[String(d.id),d])),[historyDrawings]);
   useEffect(() => {
     const controller = new AbortController();
     setBusy(true);

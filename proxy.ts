@@ -16,4 +16,4 @@ export async function proxy(request: NextRequest) {
   try { await client.auth.getUser(); } catch { /* Protected routes independently deny access when authentication cannot be verified. */ }
   return response;
 }
-export const config = {matcher: ['/api/access', '/api/drawings', '/api/catalogue/:path*', '/api/account', '/api/admin/:path*', '/api/prices', '/api/orders/:path*', '/api/onedrive/:path*', '/api/downloads/:path*', '/auth/callback', '/reset-password']};
+export const config = {matcher: ['/api/access', '/api/drawings/:path*', '/api/catalogue/:path*', '/api/account', '/api/admin/:path*', '/api/prices', '/api/orders/:path*', '/api/onedrive/:path*', '/api/downloads/:path*', '/auth/callback', '/reset-password']};

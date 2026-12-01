@@ -1,3 +1,4 @@
+import {catalogueSecurityChecks} from "./helpers/catalogue-security.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
@@ -328,6 +329,7 @@ test("approved private catalogue checkout preserves company rights, prices, PO a
       1,
       "repeated downloads and failed access do not create orders",
     );
+    await catalogueSecurityChecks({db,migration,buyer,pending,outsider,admin,batch,image,purpose,auth,quote,order});
   } finally {
     await db.close();
   }

@@ -1,4 +1,5 @@
 "use client";
+import {useHistoryDrawings} from "../lib/catalogue/use-history-drawings";
 import { CatalogueDownloadButton } from "./CatalogueDownloadButton";
 import { HistoryImageInfo } from "./HistoryImage";
 import type { Drawing } from "../lib/catalogue/types";
@@ -50,15 +51,13 @@ const date = (value: string) =>
     timeZone: "Europe/Amsterdam",
   }).format(new Date(value));
 export function OrderHistory({ drawings = [], admin = false }: { drawings?: Drawing[]; admin?: boolean } = {}) {
-  const images = useMemo(
-    () => new Map(drawings.map((d) => [String(d.id), d])),
-    [drawings],
-  );
   const [page, setPage] = useState(1),
     [refresh, setRefresh] = useState(0),
     [history, setHistory] = useState<History | null>(null),
     [error, setError] = useState(""),
     [busy, setBusy] = useState(true);
+  const historyDrawings=useHistoryDrawings(history?.orders.flatMap(o=>o.order_items.map(i=>i.drawing_id))||[],drawings);
+  const images=useMemo(()=>new Map(historyDrawings.map(d=>[String(d.id),d])),[historyDrawings]);
   useEffect(() => {
     const controller = new AbortController();
     setBusy(true);

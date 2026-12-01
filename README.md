@@ -393,3 +393,42 @@ Automatisering wordt expliciet ingeschakeld onder Beheer → Facturen en werkt a
 voor nieuwe echte bestellingen na die eerste inschakeling. Bestaande orders en proeven
 blijven uitgesloten. Er zijn afzonderlijke duurzame beveiligingen voor aanmaken en
 verzenden; onbekende uitkomsten worden gelezen/hersteld, nooit blind herhaald.
+
+### Serverzijdige catalogus en openbare concepten (023)
+
+Voer `database/migrations/023_catalogue_access_security.sql` volledig éénmaal uit vóór
+gebruik van de nieuwe zoekfunctie. Het script wijzigt geen beeld-ID's, orders, rechten,
+prijzen, facturen of originelen. Het blokkeert ook de oude directe bulk-RPC in Supabase.
+Zonder dit script geeft de nieuwe API bewust geen ongecontroleerde fallback-catalogus.
+
+Zoeken gaat via POST `/api/catalogue/search` (filters niet in URL's/logs), maximaal 24
+beperkte records per pagina. Lijsten bevatten afgekorte persoonslabels, datum, rechtbank,
+preview en intern ID; geen bronbestandsnaam of vrije zaakdetails. `/api/drawings/{id}`
+geeft één volledig gepubliceerd record. Historie haalt maximaal 20 benodigde recordlabels
+op met servercontrole op eigen bedrijfsrechten of beheerrol. Oude GET `/api/drawings`
+geeft 410, en beide oude bulk-RPC-implementaties zijn ingetrokken/geblokkeerd.
+
+`private.catalogue_gate` gebruikt gedeelde databasevensters per account (minuut/uur) en
+ruimere IP-minuutvensters. Dit voorkomt dat parallelle serverinstanties eigen losse limieten
+hebben. IP is alleen afkomstig van Netlify's `x-nf-client-connection-ip` wanneer NETLIFY=true;
+het wordt daggebonden HMAC-gepseudonimiseerd met de bestaande serversecret (domeinscheiding).
+Geen raw IP of zoektekst in de audit. Beveiligingsvensters ouder dan twee uur worden bij
+het uuronderhoud verwijderd. Zonder verifieerbaar platform-IP geldt altijd de accountlimiet.
+Limieten zijn te beheren in private.catalogue_access_limits; geen cliëntgestuurde paginagrootte.
+
+Toegangslogs bevatten account-ID, actie, beeld-ID waar relevant, tijdstip en volgnummer.
+Beheerders kunnen ze via Beheer → Toegangslog bekijken. Ieder uur verwijdert de production
+Scheduled Function `catalogue-security-maintenance` logs ouder dan 90 dagen en oude
+limietvensters. Geen automatisch onbeperkt incidentarchief: noodzakelijke incidentevidentie
+wordt door bevoegde beheerders apart behandeld volgens beleid. Verwijdering werkt na
+activering van 023 en succesvolle uitvoering van de Scheduled Function.
+
+`/privacy`, `/gebruiksvoorwaarden` en `/bedrijfsgegevens` zijn openbare statische pagina's,
+ook zonder account. Footerlinks zijn voor alle bezoekers zichtbaar. De juridische teksten
+zijn op expliciet verzoek openbaar als concept/in bewerking, inclusief herkenbare open
+notities. De interne DPIA wordt NIET gepubliceerd. PDF-downloads bevatten dezelfde openbare
+concepttekst. Publicatie legt nog geen registratieakkoord vast; die functie blijft apart.
+
+Technische checks: echte PostgreSQL-compatibele tests van bulkweigering, veldminimalisatie,
+paginering, details, historie-ownership, account/IP-limieten, logvelden, retentie en behoud
+van bestaande rechten. Geen volledige klant-eindtest of echte factuur-/mailactie uitgevoerd.

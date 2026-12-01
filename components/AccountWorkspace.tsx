@@ -1,4 +1,5 @@
 "use client";
+import {AccessLog} from "./AccessLog";
 import { useEffect, useState } from 'react';
 import type { Drawing } from '../lib/catalogue/types';
 import { readApiResponse } from '../lib/http/api-response.mjs';
@@ -13,7 +14,7 @@ import { CatalogueAdmin } from './CatalogueAdmin';
 import { OrderMailAdmin } from './OrderMailAdmin';
 import { MoneybirdInvoiceTrial } from './MoneybirdInvoiceTrial';
 const personal = [['account','Accountinformatie'],['bestellingen','Bestellingen'],['downloads','Downloads']];
-const management = [['beheer','Aanmeldingen'],['personen','Personen'],['bedrijven','Bedrijven & Moneybird'],['beheer-downloads','Downloads'],['beheer-bestellingen','Bestellingen'],['facturatie','Facturen'],['onedrive','OneDrive'],['catalogusbeheer','Catalogus']];
+const management = [['beheer','Aanmeldingen'],['personen','Personen'],['bedrijven','Bedrijven & Moneybird'],['beheer-downloads','Downloads'],['beheer-bestellingen','Bestellingen'],['facturatie','Facturen'],['onedrive','OneDrive'],['catalogusbeheer','Catalogus'],['toegangslog','Toegangslog']];
 export const accountPages = [...personal,...management,['bestelmails','Bestelbevestigingen'],['factuurproef','Factuurproef']].map(([id])=>id);
 export function AccountWorkspace({page,drawings}:{page:string;drawings:Drawing[]}) {
  const [account,setAccount]=useState<{is_onedrive_admin?:boolean;onedrive_admin_check_error?:string}|null>(null);
@@ -48,6 +49,7 @@ export function AccountWorkspace({page,drawings}:{page:string;drawings:Drawing[]
    {page==='facturatie'&&<><OrderInvoiceAdmin/><details className="account-tools"><summary>Mailinstellingen en eerdere factuurproef</summary><p><a className="secondary" href="#bestelmails">Bestelbevestigingen</a> <a className="secondary" href="#factuurproef">Eerdere factuurproef</a></p></details></>}
    {page==='onedrive'&&<OneDrivePanel/>}
    {page==='catalogusbeheer'&&<CatalogueAdmin/>}
+   {page==='toegangslog'&&<AccessLog/>}
    {page==='bestelmails'&&<OrderMailAdmin/>}
    {page==='factuurproef'&&<MoneybirdInvoiceTrial/>}
   </div>}
